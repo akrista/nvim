@@ -434,6 +434,9 @@ do
   require('which-key').setup {
     -- Delay between pressing a key and opening which-key (milliseconds)
     delay = 0,
+    -- Show descriptions for built-in vim commands (g*, z*, motions, etc.)
+    -- so which-key teaches vanilla vim too, not just our mappings
+    presets = { g = true, z = true, operators = true, motions = true, text_objects = true, windows = true, nav = true },
     icons = { mappings = vim.g.have_nerd_font },
     -- Document existing key chains
     spec = {
